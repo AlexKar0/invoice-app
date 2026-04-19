@@ -1,5 +1,25 @@
+@import "tailwindcss";
+
 * {
   padding: 0;
   margin: 0;
   box-sizing: border-box;
+}
+
+:root {
+  --primary: #7C5DFA;
+  --secondary: #1E2139;
+  --gray: #DFE3FA;
+  --purple: #7E88C3;
+  --danger: #EC5757;
+  --background: #F8F8FB;
+}
+
+.dark {
+  --primary: #9277FF;
+  --secondary: #252945;
+  --gray: #888EB0;
+  --purple: #0C0E16;
+  --danger: #e77e7e;
+  --background: #9277FF;
 }
